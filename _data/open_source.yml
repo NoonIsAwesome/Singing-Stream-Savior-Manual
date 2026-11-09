@@ -1,5 +1,7 @@
 ui:
   zh-TW:
+    alignment_title: "自動歌詞對齊的來源與授權"
+    alignment_text: "選用的自動歌詞對齊模組使用 TIFA（Team OpenVPI）。程式碼採 MIT，未修改的 TIFA-1.0 模型採 CC BY-NC-SA 4.0。來源、署名與完整授權保留在模組的 THIRD_PARTY_NOTICES.txt、source/LICENSE 及 licenses 內。模型授權不延伸至流經模型的歌曲或歌詞；這些內容仍需各自適用的使用授權。"
     eyebrow: "OPEN SOURCE · LICENSES"
     title: "第三方元件與授權聲明"
     lead: "歌回救星使用了許多開源專案，才能完成音訊播放、裝置整合、歌詞轉換與 UVR 人聲消除。謝謝每一位開發者與貢獻者。"
@@ -15,6 +17,8 @@ ui:
     closing: "本頁列出第三方元件與授權摘要，不取代各專案的完整授權文字。列出的開源專案不代表其作者或貢獻者為歌回救星背書。"
     previous: "上一頁：作者與聯絡"
   zh-CN:
+    alignment_title: "自动歌词对齐的来源与许可"
+    alignment_text: "可选的自动歌词对齐模块使用 TIFA（Team OpenVPI）。代码采用 MIT，未修改的 TIFA-1.0 模型采用 CC BY-NC-SA 4.0。来源、署名与完整许可保留在模块的 THIRD_PARTY_NOTICES.txt、source/LICENSE 及 licenses 内。模型许可不延伸至流经模型的歌曲或歌词；这些内容仍需各自适用的使用授权。"
     eyebrow: "OPEN SOURCE · LICENSES"
     title: "第三方组件与许可声明"
     lead: "Singing Stream Savior 使用了许多开源项目，才得以完成音频播放、设备集成、歌词转换与 UVR 人声消除。感谢每一位开发者和贡献者。"
@@ -30,6 +34,8 @@ ui:
     closing: "本页列出第三方组件与许可摘要，不替代各项目的完整许可文本。列出的开源项目不代表其作者或贡献者为 Singing Stream Savior 背书。"
     previous: "上一页：作者与联系"
   en:
+    alignment_title: "Sources and licenses for automatic lyrics alignment"
+    alignment_text: "The optional automatic lyrics alignment module uses TIFA (Team OpenVPI). Code is MIT; unmodified TIFA-1.0 model weights are CC BY-NC-SA 4.0. Sources, attribution and complete terms remain in the module THIRD_PARTY_NOTICES.txt, source/LICENSE and licenses directory. The model license does not apply to songs or lyrics processed through it; rights in that content remain separate."
     eyebrow: "OPEN SOURCE · LICENSES"
     title: "Third-party components and license notices"
     lead: "Singing Stream Savior builds on open-source projects for audio playback, device integration, lyric conversion, and UVR vocal removal. Thank you to every developer and contributor."
@@ -45,6 +51,8 @@ ui:
     closing: "This page lists third-party components and license summaries; it does not replace their complete license texts. No listed project or contributor endorses Singing Stream Savior."
     previous: "Previous: Creator and support"
   ja:
+    alignment_title: "歌詞の自動タイミング調整の出所とライセンス"
+    alignment_text: "追加の歌詞整列モジュールは TIFA（Team OpenVPI）を使用します。コードは MIT、未変更の TIFA-1.0 モデルは CC BY-NC-SA 4.0 です。出所、著作者表示、完全な条件はモジュールの THIRD_PARTY_NOTICES.txt、source/LICENSE、licenses に保持しています。モデルのライセンスは処理する曲や歌詞には及びません。各コンテンツの権利は別途確認してください。"
     eyebrow: "OPEN SOURCE · LICENSES"
     title: "第三者コンポーネントとライセンス通知"
     lead: "Singing Stream Savior は、音声再生、デバイス連携、歌詞変換、UVR ボーカル除去のために多くのオープンソースプロジェクトを利用しています。すべての開発者と貢献者に感謝します。"
@@ -60,6 +68,8 @@ ui:
     closing: "このページは第三者コンポーネントとライセンス概要を掲載しており、完全なライセンス文に代わるものではありません。掲載プロジェクトや貢献者が Singing Stream Savior を推奨していることを示すものではありません。"
     previous: "前のページ：制作者・お問い合わせ"
   ko:
+    alignment_title: "자동 가사 정렬의 출처 및 라이선스"
+    alignment_text: "선택 설치하는 자동 가사 정렬 모듈은 TIFA(Team OpenVPI)를 사용합니다. 코드는 MIT, 수정하지 않은 TIFA-1.0 모델은 CC BY-NC-SA 4.0입니다. 출처, 저작자 표시 및 전체 조건은 모듈의 THIRD_PARTY_NOTICES.txt, source/LICENSE 및 licenses에 보존됩니다. 모델 라이선스는 처리하는 곡이나 가사에 적용되지 않으며 해당 콘텐츠의 권리는 별개입니다."
     eyebrow: "OPEN SOURCE · LICENSES"
     title: "서드파티 구성 요소 및 라이선스 고지"
     lead: "Singing Stream Savior는 오디오 재생, 장치 연동, 가사 변환과 UVR 보컬 제거를 위해 여러 오픈 소스 프로젝트를 사용합니다. 모든 개발자와 기여자에게 감사드립니다."
@@ -239,3 +249,14 @@ projects:
     links:
       - label: "Bodoni Moda"
         url: "https://github.com/googlefonts/bodoni-moda"
+  - name: "TIFA 1.0 · Team OpenVPI (optional automatic lyrics alignment)"
+    license: "Code: MIT; unmodified model weights: CC BY-NC-SA 4.0"
+    links:
+      - label: "TIFA / Team OpenVPI"
+        url: "https://github.com/openvpi/TIFA"
+      - label: "Source-code license"
+        url: "https://github.com/openvpi/TIFA/blob/main/LICENSE"
+      - label: "TIFA 1.0 model release and attribution"
+        url: "https://github.com/openvpi/TIFA/releases/tag/v1.0.0"
+      - label: "CC BY-NC-SA 4.0"
+        url: "https://creativecommons.org/licenses/by-nc-sa/4.0/"
