@@ -1,0 +1,58 @@
+release:
+  version: "2.2.1.4"
+  date: "2026-11-12"
+  latest: true
+  type:
+    en: "Lower memory use, clearer UVR processing status, and ASIO compatibility and monitoring fixes."
+    zh-TW: "降低記憶體使用率，修正 UVR 處理狀態與 ASIO 相容性、監聽選單及啟動失敗提示。"
+    zh-CN: "降低内存使用率，修复 UVR 处理状态与 ASIO 兼容性、监听菜单及启动失败提示。"
+    ja: "メモリ使用量を削減し、UVR の処理状況表示、ASIO の互換性とモニター出力を改善しました。"
+    ko: "메모리 사용량을 줄이고 UVR 처리 상태, ASIO 호환성 및 모니터링 출력을 개선했습니다."
+  release_url: "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/tag/v2.2.1.4"
+  summary:
+    en: "Lower memory use, clearer UVR processing status, and ASIO compatibility and monitoring fixes."
+    zh-TW: "降低記憶體使用率，修正 UVR 處理狀態與 ASIO 相容性、監聽選單及啟動失敗提示。"
+    zh-CN: "降低内存使用率，修复 UVR 处理状态与 ASIO 兼容性、监听菜单及启动失败提示。"
+    ja: "メモリ使用量を削減し、UVR の処理状況表示、ASIO の互換性とモニター出力を改善しました。"
+    ko: "메모리 사용량을 줄이고 UVR 처리 상태, ASIO 호환성 및 모니터링 출력을 개선했습니다."
+  items:
+    en:
+      - "Reduce the application's memory use."
+      - "Fix UVR processing cards incorrectly reporting GPU processing on computers without a compatible GPU."
+      - "Add song-number display options to Transparent White V2 and Transparent Black V2."
+      - "Default theme: independently hide section headings and layout guides with adjacent options, keeping only song information and lists for a custom background."
+      - "Improve ASIO device-buffer compatibility."
+      - "Restore the monitoring output selector. Choose a stereo output pair provided by the active ASIO driver and save the selection."
+      - "Clearly report audio-routing startup failures. If advanced routing falls back to ordinary playback, show that the route is inactive and explain why."
+    zh-TW:
+      - "降低軟體的記憶體使用率。"
+      - "UVR 處理狀態修正：修正沒有 GPU 卻顯示 GPU 處理的問題。"
+      - "Transparent White／Black V2：新增歌曲編號呈現方式的選擇。"
+      - "Default 主題：新增與版面輔助線相鄰的區塊標題開關，可隱藏標題與虛線，只保留歌曲資訊和清單，方便搭配自訂底圖。"
+      - "改善 ASIO 裝置 buffer 相容性。"
+      - "補回監聽輸出選單。可以選擇目前 ASIO 驅動提供的立體聲輸出通道，並保存設定。"
+      - "啟動失敗時清楚提示。如果進階路由沒有成功啟動、退回一般播放，會顯示路由未啟用與失敗原因。"
+    zh-CN:
+      - "降低软件的内存使用率。"
+      - "修复 UVR 在没有 GPU 的电脑上仍显示 GPU 处理的问题。"
+      - "Transparent White／Black V2：新增歌曲编号显示方式的选择。"
+      - "Default 主题：新增与布局辅助线相邻的区块标题开关，可隐藏标题与虚线，只保留歌曲信息和列表，方便搭配自定义底图。"
+      - "改善 ASIO 设备 buffer 兼容性。"
+      - "恢复监听输出菜单。可以选择当前 ASIO 驱动提供的立体声输出通道，并保存设置。"
+      - "启动失败时清楚提示。如果进阶路由没有成功启动、退回普通播放，会显示路由未启用与失败原因。"
+    ja:
+      - "アプリのメモリ使用量を削減しました。"
+      - "対応 GPU のない PC でも UVR が GPU 処理中と表示される問題を修正しました。"
+      - "Transparent White V2／Transparent Black V2 に曲番号の表示方法を追加しました。"
+      - "Default テーマに見出しの表示切り替えを追加。レイアウトガイドと並べて調整し、曲情報とリストだけを独自の背景に重ねられます。"
+      - "ASIO デバイスのバッファー互換性を改善しました。"
+      - "モニター出力の選択メニューを復元しました。現在の ASIO ドライバーが提供するステレオ出力ペアを選び、設定を保存できます。"
+      - "音声ルーティングの起動失敗を明確に表示します。高度なルーティングが通常再生へ戻った場合、ルートが無効であることと失敗理由を表示します。"
+    ko:
+      - "프로그램의 메모리 사용량을 줄였습니다."
+      - "호환 GPU가 없는 PC에서도 UVR이 GPU 처리 중으로 표시되는 문제를 수정했습니다."
+      - "Transparent White V2／Transparent Black V2에 곡 번호 표시 방식 선택을 추가했습니다."
+      - "Default 테마에 구역 제목 표시 옵션을 추가했습니다. 안내선 옵션과 함께 조정해 곡 정보와 목록만 사용자 배경 위에 표시할 수 있습니다."
+      - "ASIO 장치 버퍼 호환성을 개선했습니다."
+      - "모니터링 출력 선택 메뉴를 복원했습니다. 현재 ASIO 드라이버가 제공하는 스테레오 출력 채널을 선택하고 설정을 저장할 수 있습니다."
+      - "오디오 라우팅 시작 실패를 명확히 표시합니다. 고급 라우팅이 일반 재생으로 돌아가면 라우트가 비활성 상태임을 알리고 실패 원인을 표시합니다."
