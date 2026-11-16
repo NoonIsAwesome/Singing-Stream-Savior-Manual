@@ -1,7 +1,7 @@
 release:
   version: "2.2.1.4"
   date: "2026-11-12"
-  latest: true
+  latest: false
   type:
     en: "Lower memory use, clearer UVR processing status, and ASIO compatibility and monitoring fixes."
     zh-TW: "降低記憶體使用率，修正 UVR 處理狀態與 ASIO 相容性、監聽選單及啟動失敗提示。"
