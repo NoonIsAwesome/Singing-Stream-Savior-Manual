@@ -2,7 +2,7 @@ release:
   version: "2.2.1.5"
   date: "2026-11-16"
   publishedAt: "2026-11-16T15:41:32Z"
-  latest: true
+  latest: false
   type:
     en: "Restore OBS song-list motion, preserve GPU preferences between UVR batches, and keep Monitor errors visible."
     zh-TW: "恢復 OBS 歌單動態、保留 UVR 跨批次 GPU 偏好，並避免 Monitor 錯誤提示被刷新覆蓋。"

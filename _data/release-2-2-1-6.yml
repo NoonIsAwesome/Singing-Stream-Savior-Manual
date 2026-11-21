@@ -1,0 +1,39 @@
+release:
+  version: "2.2.1.6"
+  date: "2026-11-21"
+  publishedAt: "2026-11-21T02:42:33Z"
+  latest: true
+  type:
+    en: "Restore a backed-up streamer identity and get more detail when a Monitor device switch fails."
+    zh-TW: "從備份還原主播身分，並在手動音訊診斷中查看監聽裝置切換失敗的詳細原因。"
+    zh-CN: "从备份恢复主播身份，并在手动音频诊断中查看监听设备切换失败的详细原因。"
+    ja: "配信者 ID をバックアップから復元でき、モニターデバイスの切り替え失敗の詳細を確認できます。"
+    ko: "백업한 스트리머 신원을 복원하고 모니터 장치 전환 실패의 자세한 원인을 확인할 수 있습니다."
+  release_url: "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/tag/v2.2.1.6"
+  summary:
+    en: "Restore a backed-up streamer identity and get more detail when a Monitor device switch fails."
+    zh-TW: "從備份還原主播身分，並在手動音訊診斷中查看監聽裝置切換失敗的詳細原因。"
+    zh-CN: "从备份恢复主播身份，并在手动音频诊断中查看监听设备切换失败的详细原因。"
+    ja: "配信者 ID をバックアップから復元でき、モニターデバイスの切り替え失敗の詳細を確認できます。"
+    ko: "백업한 스트리머 신원을 복원하고 모니터 장치 전환 실패의 자세한 원인을 확인할 수 있습니다."
+  items:
+    en:
+      - "The S3S user Discord is open. Ask questions, report issues, request features, chat with other users and receive update news. [Join the Discord](https://discord.gg/3ST7NyCSrT)"
+      - "**Audience requests**: After reinstalling or moving to a new computer, users who backed up their streamer identity can select Restore Streamer Identity on the audience requests home screen."
+      - "**Audio diagnostics**: When a Monitor device switch fails, the manually exported diagnostic report records more detail about the cause."
+    zh-TW:
+      - "開放 S3S 使用者 Discord 群組。提供發問、問題回報、功能許願、交流與更新通知。 [加入群組](https://discord.gg/3ST7NyCSrT)"
+      - "**觀眾點歌**：重灌或換電腦後，已備份主播身分的使用者，可以在觀眾點歌首頁選擇「還原主播身分」。"
+      - "**音訊診斷**：監聽裝置切換失敗時，手動匯出的診斷報告會記錄更詳細的失敗原因。"
+    zh-CN:
+      - "开放 S3S 用户 Discord 群组。提供提问、问题反馈、功能建议、交流与更新通知。 [加入群组](https://discord.gg/3ST7NyCSrT)"
+      - "**观众点歌**：重装系统或更换电脑后，已备份主播身份的用户可以在观众点歌首页选择「恢复主播身份」。"
+      - "**音频诊断**：监听设备切换失败时，手动导出的诊断报告会记录更详细的失败原因。"
+    ja:
+      - "S3S ユーザー Discord を開設。質問、不具合報告、機能リクエスト、交流、更新情報の確認に利用できます。 [Discord に参加](https://discord.gg/3ST7NyCSrT)"
+      - "**視聴者リクエスト**：再インストールや PC の買い替え後、配信者 ID をバックアップした方は、視聴者リクエストのホーム画面で「配信者 ID を復元」を選べます。"
+      - "**音声診断**：モニターデバイスの切り替えに失敗した場合、手動で出力する診断レポートに、より詳しい原因が記録されます。"
+    ko:
+      - "S3S 사용자 Discord를 개설했습니다. 질문, 문제 제보, 기능 요청, 사용자 교류와 업데이트 소식을 확인할 수 있습니다. [Discord 참여](https://discord.gg/3ST7NyCSrT)"
+      - "**시청자 신청곡**: 재설치하거나 새 PC로 옮긴 뒤, 스트리머 신원을 백업한 사용자는 시청자 신청곡 홈 화면에서 ‘스트리머 신원 복원’을 선택할 수 있습니다."
+      - "**오디오 진단**: 모니터 장치 전환이 실패하면 수동으로 내보낸 진단 보고서에 더 자세한 실패 원인이 기록됩니다."
