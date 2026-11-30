@@ -2,7 +2,7 @@ release:
   version: "2.2.1.6"
   date: "2026-11-21"
   publishedAt: "2026-11-21T02:42:33Z"
-  latest: true
+  latest: false
   type:
     en: "Restore a backed-up streamer identity and get more detail when a Monitor device switch fails."
     zh-TW: "從備份還原主播身分，並在手動音訊診斷中查看監聽裝置切換失敗的詳細原因。"

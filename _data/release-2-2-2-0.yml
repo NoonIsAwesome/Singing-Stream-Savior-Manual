@@ -1,0 +1,55 @@
+# Approved release copy; LOCAL preparation only. GitHub published_at replaces the prepared timestamp before publication.
+release:
+  version: "2.2.2.0"
+  date: "2026-11-30"
+  publishedAt: "2026-11-30T06:05:27Z"
+  latest: true
+  release_url: "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/tag/v2.2.2.0"
+  type:
+    en: "New OBS song-list themes and updated animated lyrics, plus improvements to Windows monitoring and Standard Player Mode."
+    zh-TW: "新增 OBS 歌單主題、更新動態歌詞，並改善 Windows 音訊監聽與一般播放器。"
+    zh-CN: "新增 OBS 歌单主题、更新动态歌词，并改进 Windows 音频监听和普通播放器。"
+    ja: "OBS の曲リストテーマと動く歌詞を更新し、Windows の音声モニターと標準プレーヤーを改善しました。"
+    ko: "OBS 곡 목록 테마와 움직이는 가사를 업데이트하고, Windows 오디오 모니터링과 일반 플레이어를 개선했습니다."
+  summary:
+    en: "New OBS song-list themes and updated animated lyrics, plus improvements to Windows monitoring and Standard Player Mode."
+    zh-TW: "新增 OBS 歌單主題、更新動態歌詞，並改善 Windows 音訊監聽與一般播放器。"
+    zh-CN: "新增 OBS 歌单主题、更新动态歌词，并改进 Windows 音频监听和普通播放器。"
+    ja: "OBS の曲リストテーマと動く歌詞を更新し、Windows の音声モニターと標準プレーヤーを改善しました。"
+    ko: "OBS 곡 목록 테마와 움직이는 가사를 업데이트하고, Windows 오디오 모니터링과 일반 플레이어를 개선했습니다."
+  items:
+    en:
+      - "[Discord community](https://discord.gg/3ST7NyCSrT): Ask usage questions in the support channel and report issues in the bug reports channel."
+      - "Audio monitoring: Fixed an issue where some devices could fail to open or produce sound when switching between 44.1 and 48 kHz in Windows shared mode. If the new device fails to open, the app restores the previous monitor device."
+      - "Standard Player Mode: Hid the microphone and practice sections that are not yet enabled."
+      - "New OBS song-list themes: Rainy Window, Christmas Carol Garland, Christmas Snowglobe, Horizon Chronograph, Celestial Astrolabe, Coral Reef Sanctuary, Glasswing Conservatory, Silk Aurora, and Vinyl Halo."
+      - "OBS theme updates: Updated existing themes including Bubble Drift, Signal Line, and Simple Player, and improved upcoming-song displays. Quiet Ledger can rotate several upcoming songs within a single row."
+      - "Animated lyrics: Updated the styles and their previews. Supported styles let you choose whether lyrics appear as a whole line or word by word."
+    zh-TW:
+      - "[Discord 群組](https://discord.gg/3ST7NyCSrT)：有使用上的疑問，歡迎到「使用問答」詢問；遇到異常，也可以到「問題回報」發文。"
+      - "音訊監聽：修正 Windows 共用模式下，部分裝置在 44.1／48 kHz 切換時可能開啟失敗或沒有聲音的問題。若新裝置開啟失敗，程式會恢復原本的監聽裝置。"
+      - "一般播放器：隱藏尚未啟用的麥克風和練唱區塊。"
+      - "OBS 歌單新主題：Rainy Window、Christmas Carol Garland、Christmas Snowglobe、Horizon Chronograph、Celestial Astrolabe、Coral Reef Sanctuary、Glasswing Conservatory、Silk Aurora（絹霧極光）和 Vinyl Halo。"
+      - "OBS 主題更新：更新 Bubble Drift、Signal Line、Simple Player 等既有主題及待播顯示。Quiet Ledger 可在同一列依序顯示多首待播歌曲。"
+      - "動態歌詞：更新樣式與預覽，支援的樣式可選擇整行／逐字顯示。"
+    zh-CN:
+      - "[Discord 群组](https://discord.gg/3ST7NyCSrT)：使用问题欢迎到「使用问答」咨询，遇到异常可以到「问题回报」发帖。"
+      - "音频监听：修复 Windows 共享模式下，部分设备在 44.1／48 kHz 之间切换时可能打开失败或没有声音的问题。如果新设备打开失败，程序会恢复原来的监听设备。"
+      - "普通播放器：隐藏尚未启用的麦克风和练唱区域。"
+      - "OBS 歌单新主题：Rainy Window、Christmas Carol Garland、Christmas Snowglobe、Horizon Chronograph、Celestial Astrolabe、Coral Reef Sanctuary、Glasswing Conservatory、Silk Aurora（绢雾极光）和 Vinyl Halo。"
+      - "OBS 主题更新：更新 Bubble Drift、Signal Line、Simple Player 等现有主题及待播显示。Quiet Ledger 可在同一行依次显示多首待播歌曲。"
+      - "动态歌词：更新样式和预览，支持的样式可选择整句或逐词显示。"
+    ja:
+      - "[Discord コミュニティ](https://discord.gg/3ST7NyCSrT)：使い方の質問は質問チャンネルへ、不具合は報告チャンネルへお寄せください。"
+      - "音声モニター：Windows の共有モードで 44.1 kHz と 48 kHz を切り替える際に、一部のデバイスが開けない、または音が出ない問題を修正しました。新しいデバイスを開けない場合は、元のモニターデバイスに戻ります。"
+      - "標準プレーヤー：まだ有効になっていないマイクと練習のエリアを非表示にしました。"
+      - "OBS の新しい曲リストテーマ：Rainy Window、Christmas Carol Garland、Christmas Snowglobe、Horizon Chronograph、Celestial Astrolabe、Coral Reef Sanctuary、Glasswing Conservatory、Silk Aurora、Vinyl Halo。"
+      - "OBS テーマの更新：Bubble Drift、Signal Line、Simple Player などの既存テーマと待機曲の表示を更新しました。Quiet Ledger では複数の待機曲を同じ行に順番に表示できます。"
+      - "動く歌詞：スタイルとプレビューを更新しました。対応スタイルでは、行全体を表示するか、語ごとに表示するかを選べます。"
+    ko:
+      - "[Discord 커뮤니티](https://discord.gg/3ST7NyCSrT): 사용 방법은 질문 채널에, 이상 동작은 문제 신고 채널에 남겨 주세요."
+      - "오디오 모니터링: Windows 공유 모드에서 44.1 kHz와 48 kHz를 전환할 때 일부 장치가 열리지 않거나 소리가 나오지 않는 문제를 수정했습니다. 새 장치를 열지 못하면 이전 모니터링 장치로 돌아갑니다."
+      - "일반 플레이어: 아직 활성화되지 않은 마이크와 노래 연습 영역을 숨겼습니다."
+      - "새 OBS 곡 목록 테마: Rainy Window, Christmas Carol Garland, Christmas Snowglobe, Horizon Chronograph, Celestial Astrolabe, Coral Reef Sanctuary, Glasswing Conservatory, Silk Aurora, Vinyl Halo."
+      - "OBS 테마 업데이트: Bubble Drift, Signal Line, Simple Player 등 기존 테마와 대기곡 표시를 업데이트했습니다. Quiet Ledger에서는 여러 대기곡을 한 줄에 순서대로 표시할 수 있습니다."
+      - "움직이는 가사: 스타일과 미리보기를 업데이트했습니다. 지원하는 스타일에서는 한 줄 전체 또는 단어 단위로 표시할 수 있습니다."
