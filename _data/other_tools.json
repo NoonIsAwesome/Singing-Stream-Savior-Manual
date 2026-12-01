@@ -100,12 +100,12 @@
     {
       "id": "fanart-downloader",
       "name": "FanArtDownloader",
-      "version": "3.0.0.1",
+      "version": "3.0.0.2",
       "repository": "https://github.com/NoonIsAwesome/XFanArtDownloader",
       "filename": "XFanArtDownloader.exe",
-      "bytes": 62297759,
-      "sha256": "5d4598dfc803aeed294d4e801120fd1e175e814875e40e6504025e4f54478413",
-      "mirror_url": "https://github.com/NoonIsAwesome/XFanArtDownloader/releases/download/v3.0.0.1/XFanArtDownloader.exe",
+      "bytes": 62301149,
+      "sha256": "9c134cf6bb3977f8082e393abe4a7d192d89c2ac8d2cdeae4810db57222784f3",
+      "mirror_url": "https://github.com/NoonIsAwesome/XFanArtDownloader/releases/download/v3.0.0.2/XFanArtDownloader.exe",
       "text": {
         "zh-TW": {
           "summary": "把 X 上的 FanArt 圖片與影片，依指定標籤收集到電腦。",
@@ -184,7 +184,7 @@
         }
       },
       "screenshot": "/assets/images/other-tools-fanart-3.0.png",
-      "download_url": "https://downloads.noonisawesome.dev/fanart-downloader/3.0.0.1/XFanArtDownloader.exe"
+      "download_url": "https://downloads.noonisawesome.dev/fanart-downloader/3.0.0.2/XFanArtDownloader.exe"
     }
   ]
 }
