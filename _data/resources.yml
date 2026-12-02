@@ -5,7 +5,7 @@ software:
   download_url: "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.0/Singing.Stream.Savior.2.2.2.0.zip"
   release_url: "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/tag/v2.2.2.0"
   file_size: "897 MB"
-  sha256: "76a9cc930cb461df1557539f1b5f52f32c82e15e2c8d890026e9d0f86b26a0aa"
+  sha256: "7db05cbc6fc2209741653cb62d942f3c8e79eb6fb33c5f64e941b3f23b460d44"
   updated_at: "2026-11-30"
 
   # Permanent R2 mirror is bound to the exact official release bytes.
