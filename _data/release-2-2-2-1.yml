@@ -1,0 +1,55 @@
+# Local release preparation; official publication closeout replaces timestamp.
+release:
+  version: "2.2.2.1"
+  date: "2026-12-06"
+  publishedAt: "2026-12-06T06:47:03Z"
+  latest: true
+  release_url: "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/tag/v2.2.2.1"
+  type:
+    en: "Refines OBS theme layouts, song-list scrolling and long-title readability."
+    zh-TW: "改善 OBS 主題版面、歌單捲動及長歌名的閱讀體驗。"
+    zh-CN: "改善 OBS 主题布局、歌单滚动及长歌名的阅读体验。"
+    ja: "OBS テーマのレイアウト、曲リストのスクロール、長い曲名の読みやすさを改善しました。"
+    ko: "OBS 테마 레이아웃, 곡 목록 스크롤 및 긴 곡 제목의 가독성을 개선했습니다."
+  summary:
+    en: "Refines OBS theme layouts, song-list scrolling and long-title readability."
+    zh-TW: "改善 OBS 主題版面、歌單捲動及長歌名的閱讀體驗。"
+    zh-CN: "改善 OBS 主题布局、歌单滚动及长歌名的阅读体验。"
+    ja: "OBS テーマのレイアウト、曲リストのスクロール、長い曲名の読みやすさを改善しました。"
+    ko: "OBS 테마 레이아웃, 곡 목록 스크롤 및 긴 곡 제목의 가독성을 개선했습니다."
+  items:
+    en:
+      - "Christmas Carol Garland: fixed clipped first and last song-list rows and their backgrounds; the list holds at the bottom for four seconds."
+      - "Rainy Window: removed unintended lines between songs. Continuous scrolling is the default; paged display remains available."
+      - "Silk Aurora: fixed unnecessary marquee scrolling for short titles and made continuous song-list scrolling the default."
+      - "Celestial Astrolabe, Coral Reef Sanctuary and Glasswing Conservatory: added a four-second bottom hold; corrected the Now Singing display in Coral Reef Sanctuary."
+      - "Christmas Snowglobe: corrected the idle/BGM chat-topic display and song-list rotation so a long title can finish its reading pass when a second song is added."
+      - "Shared title and list motion: default title scrolling adapts to actual overflow, and long lists scroll faster within the theme's limits. Explicit manual title-speed settings are preserved."
+    zh-TW:
+      - "Christmas Carol Garland：修正歌單首尾歌曲及底圖裁切，歌單捲動到底部後停留 4 秒。"
+      - "Rainy Window：移除歌曲列之間不應出現的橫線，預設使用連續捲動，仍可切換為分頁顯示。"
+      - "Silk Aurora（絹霧極光）：修正短歌名誤啟動跑馬燈，歌單預設改為連續捲動。"
+      - "Celestial Astrolabe、Coral Reef Sanctuary、Glasswing Conservatory：歌單底部停留 4 秒；另修正 Coral Reef Sanctuary 的 Now Singing 顯示。"
+      - "Christmas Snowglobe：修正待機／BGM 聊天話題顯示及歌單輪播，新增第二首歌曲時，讓原本的長歌名完成閱讀再換列。"
+      - "共用標題與歌單動態：預設跑馬燈速度依實際溢出長度調整，較長歌單在主題設定上限內適度加速；保留使用者手動指定的非預設標題速度。"
+    zh-CN:
+      - "Christmas Carol Garland：修复歌单首尾歌曲及底图被裁切的问题，歌单滚动到底部后停留 4 秒。"
+      - "Rainy Window：移除歌曲行之间不应出现的横线，默认使用连续滚动，仍可切换为分页显示。"
+      - "Silk Aurora（绢雾极光）：修复短歌名误启动跑马灯的问题，歌单默认改为连续滚动。"
+      - "Celestial Astrolabe、Coral Reef Sanctuary、Glasswing Conservatory：歌单底部停留 4 秒；另修复 Coral Reef Sanctuary 的 Now Singing 显示。"
+      - "Christmas Snowglobe：修复待机／BGM 聊天话题显示及歌单轮播，加入第二首歌曲时，让原有长歌名完成阅读后再切换。"
+      - "共享标题与歌单动效：默认跑马灯速度根据实际溢出长度调整，较长歌单在主题设置上限内适度加速；保留用户手动指定的非默认标题速度。"
+    ja:
+      - "Christmas Carol Garland：曲リストの先頭・末尾の行と背景が切れる問題を修正し、末尾で4秒間停止するようにしました。"
+      - "Rainy Window：曲の行間に意図せず表示される横線を削除しました。既定は連続スクロールで、ページ切り替え表示も選べます。"
+      - "Silk Aurora：短い曲名でもマーキーが動く問題を修正し、曲リストの既定を連続スクロールに変更しました。"
+      - "Celestial Astrolabe、Coral Reef Sanctuary、Glasswing Conservatory：曲リストの末尾で4秒間停止するように変更し、Coral Reef Sanctuary の Now Singing 表示も修正しました。"
+      - "Christmas Snowglobe：待機／BGM 中のトークテーマ表示と曲リストの切り替えを修正しました。2曲目が追加されても、長い曲名を読み終えてから次の行へ進みます。"
+      - "共通のタイトル・リスト動作：既定のマーキー速度は実際にはみ出す長さに応じて調整されます。長いリストはテーマの上限内で加速し、手動指定した既定値以外のタイトル速度は維持されます。"
+    ko:
+      - "Christmas Carol Garland: 곡 목록의 첫 행과 마지막 행 및 배경이 잘리는 문제를 수정하고, 목록 하단에서 4초 동안 멈추도록 변경했습니다."
+      - "Rainy Window: 곡 사이에 불필요하게 표시되던 가로선을 제거했습니다. 기본값은 연속 스크롤이며 페이지 방식도 선택할 수 있습니다."
+      - "Silk Aurora: 짧은 곡 제목에도 마키 스크롤이 시작되는 문제를 수정하고 곡 목록의 기본 표시 방식을 연속 스크롤로 변경했습니다."
+      - "Celestial Astrolabe, Coral Reef Sanctuary, Glasswing Conservatory: 곡 목록 하단에서 4초 동안 멈추도록 변경했습니다. Coral Reef Sanctuary의 Now Singing 표시도 수정했습니다."
+      - "Christmas Snowglobe: 대기/BGM 중 대화 주제 표시와 곡 목록 전환을 수정했습니다. 두 번째 곡이 추가되더라도 긴 제목을 끝까지 읽을 수 있도록 한 뒤 다음 행으로 전환합니다."
+      - "공통 제목 및 목록 동작: 기본 마키 속도를 실제 넘치는 길이에 맞춰 조정합니다. 긴 목록은 테마 설정 한도 내에서 빨라지며, 사용자가 기본값과 다르게 직접 지정한 제목 속도는 유지됩니다."
