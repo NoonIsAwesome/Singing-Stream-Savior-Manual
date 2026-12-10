@@ -3,7 +3,7 @@ release:
   version: "2.2.2.1"
   date: "2026-12-09"
   publishedAt: "2026-12-09T17:29:27Z"
-  latest: true
+  latest: false
   release_url: "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/tag/v2.2.2.1"
   type:
     en: "Refines OBS theme layouts, song-list scrolling and long-title readability."
