@@ -3,7 +3,7 @@ release:
   version: "2.2.2.2"
   date: "2026-12-13"
   publishedAt: "2026-12-13T05:04:01Z"
-  latest: true
+  latest: false
   release_url: "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/tag/v2.2.2.2"
   type:
     en: "Improves Advanced Audio routing, live lyric timing, and Launcher update recovery."

@@ -1,0 +1,55 @@
+# Local release preparation. Official publication closeout replaces the timestamp.
+release:
+  version: "2.2.2.3"
+  date: "2026-12-16"
+  publishedAt: "2026-12-16T00:00:00Z"
+  latest: true
+  release_url: "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/tag/v2.2.2.3"
+  type:
+    en: "We recommend that everyone update to 2.2.2.3 for more reliable YouTube playback and downloads."
+    zh-TW: "建議所有使用者更新至 2.2.2.3，改善 YouTube 伴奏的播放與下載。"
+    zh-CN: "建议所有用户更新至 2.2.2.3，改善 YouTube 伴奏的播放与下载。"
+    ja: "YouTube 伴奏の再生とダウンロードを改善しました。すべての方に 2.2.2.3 への更新をおすすめします。"
+    ko: "YouTube 반주 재생과 다운로드를 개선했습니다. 모든 사용자에게 2.2.2.3 업데이트를 권장합니다."
+  summary:
+    en: "We recommend that everyone update to 2.2.2.3 for more reliable YouTube playback and downloads."
+    zh-TW: "建議所有使用者更新至 2.2.2.3，改善 YouTube 伴奏的播放與下載。"
+    zh-CN: "建议所有用户更新至 2.2.2.3，改善 YouTube 伴奏的播放与下载。"
+    ja: "YouTube 伴奏の再生とダウンロードを改善しました。すべての方に 2.2.2.3 への更新をおすすめします。"
+    ko: "YouTube 반주 재생과 다운로드를 개선했습니다. 모든 사용자에게 2.2.2.3 업데이트를 권장합니다."
+  items:
+    en:
+      - "Important update for YouTube playback and downloads — Tracks with a silent intro can now start correctly. The app also handles fallback audio downloads more reliably."
+      - "The app now uses its built-in YouTube parser when the installed copy is older. If link resolution times out, it starts preparing backup audio right away."
+      - "If the temporary audio fallback cannot find a compatible format, the app can use the format selection from Download Audio. Size and time limits still apply."
+      - "While YouTube audio loads, a message in the lower left shows the wait time and any switch to backup audio. Press Stop to cancel. Playback errors no longer interrupt you with a dialog."
+      - "Playback and UVR messages distinguish a link that could not be read from audio that could not be opened. Export Diagnostics also records the step that failed."
+      - "Join the Singing Stream Savior Discord community to ask questions, report issues, request features, discuss the app, or get update announcements. [Join the Discord community](https://discord.gg/3ST7NyCSrT)"
+    zh-TW:
+      - "【重要更新】YouTube 播放與下載　修正部分伴奏因開頭靜音而無法播放的問題，並改善備援音訊的下載方式。"
+      - "已安裝的 YouTube 解析元件較舊時，會自動使用程式內建的新版。解析逾時後會直接準備備援音訊，減少重複等待。"
+      - "暫存備援找不到相容格式時，可改用「下載音訊」的格式選擇方式。檔案大小與等候時間仍有上限。"
+      - "等待 YouTube 音訊時，左下角泡泡會顯示等候秒數與備援進度，按「停止」即可取消。播放失敗時也會在左下角提示，不必先關閉對話框。"
+      - "播放與 UVR 的提示會區分連結解析失敗與音訊開啟失敗。「匯出診斷資料」也會記錄失敗的步驟。"
+      - "歡迎加入歌回救星 Discord 群組，詢問使用問題、回報異常、許願新功能、參與討論或接收更新通知。[加入 Discord 群組](https://discord.gg/3ST7NyCSrT)"
+    zh-CN:
+      - "【重要更新】YouTube 播放与下载　修复部分伴奏因开头静音而无法播放的问题，并改进备用音频的下载方式。"
+      - "如果已安装的 YouTube 解析组件较旧，软件会自动使用内置的新版。解析超时后会直接准备备用音频，减少重复等待。"
+      - "临时音频备用方案找不到兼容格式时，可改用「下载音频」的格式选择方式。文件大小和等待时间仍有限制。"
+      - "等待 YouTube 音频时，左下角气泡会显示等待秒数与备用音频的准备进度，按“停止”即可取消。播放失败时也会在左下角提示，无需关闭对话框。"
+      - "播放与 UVR 的提示会区分链接解析失败和音频打开失败。“导出诊断数据”也会记录失败的步骤。"
+      - "欢迎加入歌回救星 Discord 群组，咨询使用问题、反馈异常、提出功能建议、参与讨论或接收更新通知。[加入 Discord 群组](https://discord.gg/3ST7NyCSrT)"
+    ja:
+      - "【重要な更新】YouTube の再生とダウンロード　冒頭に無音部分がある一部の伴奏を再生できない問題を修正し、代替音声のダウンロード方法を改善しました。"
+      - "インストール済みの YouTube 解析ツールが古い場合は、内蔵の新しいバージョンを使います。リンクの解析がタイムアウトしたときは、すぐに予備の音声を準備します。"
+      - "一時音声の取得時に対応形式が見つからない場合は、音声ダウンロードと同じ方法で形式を選択できます。ファイルサイズと待ち時間の上限は変わりません。"
+      - "YouTube 音声の読み込み中は、左下の通知に待ち時間と代替音声の準備状況が表示されます。「停止」でキャンセルできます。再生エラーもダイアログを開かずに通知します。"
+      - "再生と UVR のエラー表示で、リンクの解析失敗と音声を開けない場合を区別できるようになりました。エクスポートした診断データにも失敗した処理が記録されます。"
+      - "歌回救星の Discord コミュニティでは、使い方の質問、不具合報告、機能のリクエスト、情報交換ができます。アップデートのお知らせもご覧いただけます。[Discord に参加する](https://discord.gg/3ST7NyCSrT)"
+    ko:
+      - "[중요 업데이트] YouTube 재생 및 다운로드　시작 부분에 무음이 있는 일부 반주가 재생되지 않는 문제를 해결하고 대체 오디오 다운로드 방식을 개선했습니다."
+      - "설치된 YouTube 분석 도구가 이전 버전이면 앱에 내장된 최신 버전을 사용합니다. 링크 분석 시간이 초과되면 곧바로 대체 오디오를 준비합니다."
+      - "임시 오디오를 가져올 때 호환되는 형식이 없으면 오디오 다운로드와 같은 방식으로 형식을 선택할 수 있습니다. 파일 크기와 대기 시간 제한은 그대로 유지됩니다."
+      - "YouTube 오디오를 불러오는 동안 왼쪽 아래 알림에 대기 시간과 대체 오디오 준비 상태가 표시됩니다. 중지를 누르면 취소할 수 있습니다. 재생 오류도 대화 상자 대신 알림으로 표시됩니다."
+      - "재생 및 UVR 오류 메시지에서 링크 분석 실패와 오디오 열기 실패를 구분합니다. 내보낸 진단 데이터에도 실패한 단계가 기록됩니다."
+      - "Singing Stream Savior Discord 커뮤니티에 참여해 사용법을 질문하거나 문제를 신고하고, 기능을 제안하거나 다른 사용자와 의견을 나눌 수 있습니다. 업데이트 소식도 받아 보세요. [Discord 커뮤니티 참여하기](https://discord.gg/3ST7NyCSrT)"
