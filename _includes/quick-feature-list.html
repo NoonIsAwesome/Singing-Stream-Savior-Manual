@@ -12,7 +12,7 @@
         <h3>{{ label | escape }}</h3>
         <ol>{% for step in entry.steps %}<li>{{ step | escape }}</li>{% endfor %}</ol>
         <p><strong>{{ qf.done | escape }}：</strong>{{ entry.done | escape }}</p>
-        {% if entry.image %}{% assign shot = '/assets/images/' | append: entry.image | relative_url %}<figure><a href="{{ shot }}"><img src="{{ shot }}" loading="lazy" alt="{{ label | escape }}"></a><figcaption>{{ qf.image_note | escape }} · {{ qf.expand | escape }}</figcaption></figure>{% endif %}
+        {% if entry.image %}{% assign shot = '/assets/images/' | append: entry.image | relative_url %}<figure><a href="{{ shot }}"><img src="{{ shot }}" loading="lazy" alt="{{ label | escape }}"></a><figcaption>{{ qf.image_note | escape }} · {{ qf.expand | escape }}{% if entry.cross_language %} · {{ qf.cross_language | escape }}{% endif %}</figcaption></figure>{% endif %}
         {% if entry.key == 'audience-requests' %}<p>{{ qf.verification | escape }}</p>{% endif %}
         <a href="{{ detail | strip | relative_url }}">{{ qf.details | escape }} →</a>
       </section>

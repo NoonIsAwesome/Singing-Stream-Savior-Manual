@@ -39,7 +39,8 @@
           "在 OBS 選取該視窗",
           "短錄影並回放"
         ],
-        "done": "看得到影片且聲音正確"
+        "done": "看得到影片且聲音正確",
+        "image": "2210/video-output-zh_TW.png"
       },
       {
         "key": "lyrics",
@@ -104,7 +105,8 @@
           "開始錄影或直播並播放測試曲",
           "查看時間戳"
         ],
-        "done": "列表出現該曲的時間"
+        "done": "列表出現該曲的時間",
+        "image": "obs-websocket-server-settings-redacted.png"
       },
       {
         "key": "uvr-vocal-removal",
@@ -125,7 +127,8 @@
           "確認播放器和待播位置",
           "試播一首"
         ],
-        "done": "找得到目前播放及下一首"
+        "done": "找得到目前播放及下一首",
+        "image": "compact-workspace.png"
       },
       {
         "key": "audience-requests",
@@ -146,11 +149,13 @@
           "依對應小節重試",
           "仍有問題時從說明匯出診斷資料"
         ],
-        "done": "已恢復，或已取得可供回報的診斷檔"
+        "done": "已恢復，或已取得可供回報的診斷檔",
+        "image": "2181/zh-TW/launcher-recovery.png"
       }
     ],
     "image_note": "操作位置示例",
-    "expand": "點圖放大"
+    "expand": "點圖放大",
+    "cross_language": "畫面語言可能與本文不同"
   },
   "zh-CN": {
     "title": "功能快速设置",
@@ -192,7 +197,8 @@
           "在 OBS 选择该窗口",
           "短录制并回放"
         ],
-        "done": "视频和声音正确"
+        "done": "视频和声音正确",
+        "image": "2210/video-output-zh_CN.png"
       },
       {
         "key": "lyrics",
@@ -257,7 +263,9 @@
           "开始录制或直播并播放测试曲",
           "查看时间戳"
         ],
-        "done": "列表出现该曲的时间"
+        "done": "列表出现该曲的时间",
+        "image": "obs-websocket-server-settings-redacted.png",
+        "cross_language": true
       },
       {
         "key": "uvr-vocal-removal",
@@ -278,7 +286,8 @@
           "确认播放器和待播位置",
           "试播一首"
         ],
-        "done": "能找到当前曲目和下一首"
+        "done": "能找到当前曲目和下一首",
+        "image": "zh-CN/compact-workspace.png"
       },
       {
         "key": "audience-requests",
@@ -289,7 +298,8 @@
           "接受一笔测试点歌"
         ],
         "done": "歌曲进入待播",
-        "image": "2200/audience-requests/01-activation.png"
+        "image": "2200/audience-requests/01-activation.png",
+        "cross_language": true
       },
       {
         "key": "settings-and-troubleshooting",
@@ -299,11 +309,13 @@
           "按对应小节重试",
           "仍有问题从帮助导出诊断数据"
         ],
-        "done": "已恢复或取得可报告的诊断文件"
+        "done": "已恢复或取得可报告的诊断文件",
+        "image": "2181/zh-CN/launcher-recovery.png"
       }
     ],
     "image_note": "操作位置示例",
-    "expand": "点击放大"
+    "expand": "点击放大",
+    "cross_language": "截图界面语言可能与本文不同"
   },
   "en": {
     "title": "Quick setup by feature",
@@ -345,7 +357,8 @@
           "Choose that window in OBS",
           "Record and replay a short test"
         ],
-        "done": "The video and intended audio are both present"
+        "done": "The video and intended audio are both present",
+        "image": "2210/video-output-en.png"
       },
       {
         "key": "lyrics",
@@ -410,7 +423,9 @@
           "Start a recording or stream and play a test song",
           "Check the timestamp list"
         ],
-        "done": "The song appears with its recorded time"
+        "done": "The song appears with its recorded time",
+        "image": "obs-websocket-server-settings-redacted.png",
+        "cross_language": true
       },
       {
         "key": "uvr-vocal-removal",
@@ -431,7 +446,8 @@
           "Locate the player and Reserve",
           "Play a test track"
         ],
-        "done": "You can find both the current and upcoming songs"
+        "done": "You can find both the current and upcoming songs",
+        "image": "en/compact-workspace.png"
       },
       {
         "key": "audience-requests",
@@ -442,7 +458,8 @@
           "Accept a test request"
         ],
         "done": "The song appears in Reserve",
-        "image": "2200/audience-requests/01-activation.png"
+        "image": "2200/audience-requests/01-activation.png",
+        "cross_language": true
       },
       {
         "key": "settings-and-troubleshooting",
@@ -452,11 +469,13 @@
           "Retry using the matching troubleshooting section",
           "If it persists, export diagnostics from Help"
         ],
-        "done": "The issue is resolved or you have a diagnostic file to report"
+        "done": "The issue is resolved or you have a diagnostic file to report",
+        "image": "2181/en/launcher-recovery.png"
       }
     ],
     "image_note": "Example showing the controls",
-    "expand": "Select to enlarge"
+    "expand": "Select to enlarge",
+    "cross_language": "The screenshot may use a different interface language."
   },
   "ja": {
     "title": "機能別クイック設定",
@@ -498,7 +517,8 @@
           "OBS でそのウィンドウを選ぶ",
           "短く録画して確認"
         ],
-        "done": "映像と意図した音声が入っている"
+        "done": "映像と意図した音声が入っている",
+        "image": "2210/video-output-ja_JP.png"
       },
       {
         "key": "lyrics",
@@ -563,7 +583,9 @@
           "録画または配信を開始して曲を再生",
           "記録した時刻を確認"
         ],
-        "done": "曲名と再生時刻が一覧に出る"
+        "done": "曲名と再生時刻が一覧に出る",
+        "image": "obs-websocket-server-settings-redacted.png",
+        "cross_language": true
       },
       {
         "key": "uvr-vocal-removal",
@@ -584,7 +606,8 @@
           "プレイヤーと予約の位置を確認",
           "曲を試しに再生"
         ],
-        "done": "いまの曲と次の曲が見つかる"
+        "done": "いまの曲と次の曲が見つかる",
+        "image": "ja/compact-workspace.png"
       },
       {
         "key": "audience-requests",
@@ -595,7 +618,8 @@
           "テストのリクエストを承認"
         ],
         "done": "曲が予約一覧に入る",
-        "image": "2200/audience-requests/01-activation.png"
+        "image": "2200/audience-requests/01-activation.png",
+        "cross_language": true
       },
       {
         "key": "settings-and-troubleshooting",
@@ -605,11 +629,13 @@
           "対応する手順で再試行",
           "続く場合はヘルプから診断データを書き出す"
         ],
-        "done": "復旧、または報告用の診断ファイルを取得できた"
+        "done": "復旧、または報告用の診断ファイルを取得できた",
+        "image": "2181/ja/launcher-recovery.png"
       }
     ],
     "image_note": "操作位置の例",
-    "expand": "選択して拡大"
+    "expand": "選択して拡大",
+    "cross_language": "画像の表示言語は本文と異なる場合があります。"
   },
   "ko": {
     "title": "기능별 빠른 설정",
@@ -651,7 +677,8 @@
           "OBS에서 해당 창 선택",
           "짧게 녹화하고 재생"
         ],
-        "done": "영상과 원하는 소리가 모두 나옴"
+        "done": "영상과 원하는 소리가 모두 나옴",
+        "image": "2210/video-output-ko_KR.png"
       },
       {
         "key": "lyrics",
@@ -716,7 +743,9 @@
           "녹화 또는 방송을 시작하고 테스트 곡 재생",
           "타임스탬프 확인"
         ],
-        "done": "곡과 기록 시간이 목록에 표시됨"
+        "done": "곡과 기록 시간이 목록에 표시됨",
+        "image": "obs-websocket-server-settings-redacted.png",
+        "cross_language": true
       },
       {
         "key": "uvr-vocal-removal",
@@ -737,7 +766,8 @@
           "플레이어와 대기열 위치 확인",
           "테스트 곡 재생"
         ],
-        "done": "현재 곡과 다음 곡을 찾을 수 있음"
+        "done": "현재 곡과 다음 곡을 찾을 수 있음",
+        "image": "ko/compact-workspace.png"
       },
       {
         "key": "audience-requests",
@@ -748,7 +778,8 @@
           "테스트 신청곡 승인"
         ],
         "done": "곡이 대기열에 들어감",
-        "image": "2200/audience-requests/01-activation.png"
+        "image": "2200/audience-requests/01-activation.png",
+        "cross_language": true
       },
       {
         "key": "settings-and-troubleshooting",
@@ -758,10 +789,12 @@
           "해당 문제 해결 절차대로 재시도",
           "해결되지 않으면 도움말에서 진단 데이터 내보내기"
         ],
-        "done": "복구했거나 보고할 진단 파일이 있음"
+        "done": "복구했거나 보고할 진단 파일이 있음",
+        "image": "2181/ko/launcher-recovery.png"
       }
     ],
     "image_note": "조작 위치 예시",
-    "expand": "선택하여 확대"
+    "expand": "선택하여 확대",
+    "cross_language": "이미지의 화면 언어가 문서와 다를 수 있습니다."
   }
 }
