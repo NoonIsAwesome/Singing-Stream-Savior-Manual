@@ -1,5 +1,6 @@
 {% assign current_lang = page.lang | default: site.lang | default: 'zh-TW' %}
-{% assign current_release = site.data["release-2-2-2-3"].release %}
+{% assign current_release = site.data["release-2-2-2-4"].release %}
+{% assign previous_product_release_2223 = site.data["release-2-2-2-3"].release %}
 {% assign previous_product_release_2222 = site.data["release-2-2-2-2"].release %}
 {% assign previous_product_release_2221 = site.data["release-2-2-2-1"].release %}
 {% assign previous_product_release_2220 = site.data["release-2-2-2-0"].release %}
@@ -58,7 +59,7 @@
 {% assign previous_feature_release = site.data["release-2-1-0-1"].release %}
 {% assign previous_major_release = site.data["release-2-1-0-0"].release %}
 {% assign releases = site.data.releases.releases %}
-{% assign release_count = releases | size | plus: 58 %}
+{% assign release_count = releases | size | plus: 59 %}
 {% if current_lang == 'zh-TW' %}
   {% assign content_lang = 'zh-TW' %}
   {% assign eyebrow = 'RELEASE HISTORY · FROM NEWEST' %}
@@ -114,6 +115,7 @@
 
 <section class="release-timeline" aria-label="{{ title }}">
   {% include release-entry.html release=current_release content_lang=content_lang latest_label=latest_label release_link=release_link items_label=items_label %}
+  {% include release-entry.html release=previous_product_release_2223 content_lang=content_lang latest_label=latest_label release_link=release_link items_label=items_label %}
   {% include release-entry.html release=previous_product_release_2222 content_lang=content_lang latest_label=latest_label release_link=release_link items_label=items_label %}
   {% include release-entry.html release=previous_product_release_2221 content_lang=content_lang latest_label=latest_label release_link=release_link items_label=items_label %}
   {% include release-entry.html release=previous_product_release_2220 content_lang=content_lang latest_label=latest_label release_link=release_link items_label=items_label %}

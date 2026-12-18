@@ -1,0 +1,40 @@
+# Local release preparation. Official publication closeout replaces the timestamp.
+release:
+  version: "2.2.2.4"
+  date: "2026-12-18"
+  publishedAt: "2026-12-18T00:00:00Z"
+  latest: true
+  release_url: "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/tag/v2.2.2.4"
+  type:
+    en: "Improved virtual audio output and OBS output selection in Advanced mode."
+    zh-TW: "改善進階模式的虛擬音訊輸出與 OBS 直送選擇。"
+    zh-CN: "改善高级模式的虚拟音频输出与 OBS 直连选项。"
+    ja: "詳細モードの仮想オーディオ出力と OBS への直接出力の選択を改善しました。"
+    ko: "고급 모드의 가상 오디오 출력과 OBS 직접 출력 선택을 개선했습니다."
+  summary:
+    en: "Improved virtual audio output and OBS output selection in Advanced mode."
+    zh-TW: "改善進階模式的虛擬音訊輸出與 OBS 直送選擇。"
+    zh-CN: "改善高级模式的虚拟音频输出与 OBS 直连选项。"
+    ja: "詳細モードの仮想オーディオ出力と OBS への直接出力の選択を改善しました。"
+    ko: "고급 모드의 가상 오디오 출력과 OBS 직접 출력 선택을 개선했습니다."
+  items:
+    en:
+      - "Fixed an issue that could leave a virtual device such as VB-CABLE silent when starting a stream output with ASIO input."
+      - "After switching to a virtual device, the OBS option stays visible even if its status is temporarily unavailable. Reopen the output list to check again without changing the current output."
+      - "Large playlists open faster. The app checks for duplicate songs as it loads the project and keeps the original song order."
+    zh-TW:
+      - "修正使用 ASIO 輸入時，VB-CABLE 等虛擬裝置在直播輸出啟動後可能收不到聲音的問題。"
+      - "切換到虛擬裝置後，即使暫時無法確認 OBS 狀態，直播輸出清單仍會保留 OBS 選項。重新展開清單即可再次檢查，不會更動目前的輸出。"
+      - "加快大型歌單專案的開啟速度，載入時更快辨識重複歌曲，保留原本的歌曲順序。"
+    zh-CN:
+      - "修复使用 ASIO 输入时，VB-CABLE 等虚拟设备在直播输出启动后可能收不到声音的问题。"
+      - "切换到虚拟设备后，即使暂时无法确认 OBS 状态，直播输出列表仍会保留 OBS 选项。重新展开列表即可再次检查，不会更改当前输出。"
+      - "提升大型歌单项目的打开速度，载入时更快识别重复歌曲，保留原有的歌曲顺序。"
+    ja:
+      - "ASIO 入力を使用して配信出力を開始すると、VB-CABLE などの仮想デバイスに音声が届かないことがある問題を修正しました。"
+      - "仮想デバイスに切り替えた後、OBS の状態を一時的に確認できなくても、配信出力の一覧に OBS が残ります。一覧を開き直すと、現在の出力を変えずに再確認できます。"
+      - "曲数の多いプロジェクトを開く時間を短縮しました。曲順を保ちながら、読み込み時の重複チェックを高速化しました。"
+    ko:
+      - "ASIO 입력으로 방송 출력을 시작할 때 VB-CABLE 등의 가상 장치에 소리가 전달되지 않을 수 있는 문제를 수정했습니다."
+      - "가상 장치로 전환한 뒤 OBS 상태를 일시적으로 확인할 수 없어도 방송 출력 목록에 OBS가 표시됩니다. 목록을 다시 열면 현재 출력을 변경하지 않고 상태를 다시 확인합니다."
+      - "곡이 많은 프로젝트를 더 빠르게 엽니다. 기존 곡 순서를 유지하면서 불러올 때 중복 곡을 더 빠르게 확인합니다."
