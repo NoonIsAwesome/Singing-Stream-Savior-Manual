@@ -13,6 +13,8 @@ translation_key: audience-requests
 
 ## 第一次使用：申請開通
 
+{% include request-verification-note.html %}
+
 {% include audience-request-steps.html group='application' %}
 
 裝置身分由軟體產生並保存在這台電腦，不需要自行建立、記錄或輸入登入密碼。之後啟動時會使用已保存的身分自動連線。

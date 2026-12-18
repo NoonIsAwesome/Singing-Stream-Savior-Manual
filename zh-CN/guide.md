@@ -8,6 +8,8 @@ manual_bundle: true
 
 # 歌回救星 2.2 使用说明
 
+{% include quick-feature-links.html %}
+
 [新版视频与音量平衡教程]({{ '/zh-CN/video-and-volume.html' | relative_url }})
 
 
@@ -358,3 +360,5 @@ Card 使用直向封面卡片，CD 使用圆形唱片效果；其他主题与正
 {% include youtube-troubleshooting.html %}
 
 {% include desktop-2180-guide.html section="appearance" %}
+
+{% include quick-feature-list.html %}

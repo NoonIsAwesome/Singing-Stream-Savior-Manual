@@ -13,6 +13,8 @@ translation_key: audience-requests
 
 ## 처음 사용하기: 활성화 신청
 
+{% include request-verification-note.html %}
+
 {% include audience-request-steps.html group='application' %}
 
 앱이 장치 인증 정보를 만들어 이 PC에 저장합니다. 로그인 비밀번호를 직접 만들거나 기록하고 입력할 필요가 없습니다. 다음 실행부터 저장된 정보로 자동 연결합니다.

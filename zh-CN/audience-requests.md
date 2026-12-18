@@ -13,6 +13,8 @@ translation_key: audience-requests
 
 ## 第一次使用：申请开通
 
+{% include request-verification-note.html %}
+
 {% include audience-request-steps.html group='application' %}
 
 设备身份由软件生成并保存在这台电脑，不需要自行创建、记录或输入登录密码。之后启动时会使用已保存的身份自动连接。

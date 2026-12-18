@@ -8,6 +8,8 @@ manual_bundle: true
 
 # Singing Stream Savior 2.2 사용자 설명서
 
+{% include quick-feature-links.html %}
+
 [동영상 및 음량 조절 안내]({{ '/ko/video-and-volume.html' | relative_url }})
 
 
@@ -358,3 +360,5 @@ Qt platform plugin 오류가 나오면 ZIP을 다시 내려받아 완전히 압�
 {% include youtube-troubleshooting.html %}
 
 {% include desktop-2180-guide.html section="appearance" %}
+
+{% include quick-feature-list.html %}

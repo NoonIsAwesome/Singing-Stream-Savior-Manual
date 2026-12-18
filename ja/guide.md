@@ -8,6 +8,8 @@ manual_bundle: true
 
 # Singing Stream Savior 2.2 ユーザーマニュアル
 
+{% include quick-feature-links.html %}
+
 [動画と音量調整のガイド]({{ '/ja/video-and-volume.html' | relative_url }})
 
 
@@ -358,3 +360,5 @@ Qt platform plugin エラーが出る場合は ZIP を再ダウンロードし�
 {% include youtube-troubleshooting.html %}
 
 {% include desktop-2180-guide.html section="appearance" %}
+
+{% include quick-feature-list.html %}

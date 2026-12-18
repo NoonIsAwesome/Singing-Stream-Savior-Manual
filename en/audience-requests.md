@@ -13,6 +13,8 @@ Screenshots show the Traditional Chinese interface and example data. The applica
 
 ## First use: apply for activation
 
+{% include request-verification-note.html %}
+
 {% include audience-request-steps.html group='application' %}
 
 The app generates and saves the device identity on this computer. You do not need to create, record or type a login password. Later starts connect automatically using the saved identity.

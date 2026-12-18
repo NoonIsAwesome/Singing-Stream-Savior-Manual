@@ -1,0 +1,5 @@
+{% assign qf_lang = page.lang | default: site.lang | default: 'zh-TW' %}
+{% assign qf = site.data.quick_features[qf_lang] %}
+{% if qf_lang == 'zh-TW' %}{% assign first_quick = '/getting-started.html#getting-started-quick-start' %}{% else %}{% capture first_quick %}/{{ qf_lang }}/guide.html#getting-started-quick-start{% endcapture %}{% endif %}
+{% if qf_lang == 'zh-TW' %}{% assign obs_quick = '/getting-started.html#first-stream-check' %}{% else %}{% capture obs_quick %}/{{ qf_lang }}/guide.html#first-stream-check{% endcapture %}{% assign obs_quick = obs_quick | strip %}{% endif %}
+<nav class="quick-feature-links" aria-label="{{ qf.intro | escape }}"><a class="button" href="{{ first_quick | relative_url }}">{{ qf.first | escape }}</a><a class="button secondary" href="{{ obs_quick | relative_url }}">{{ qf.obs | escape }}</a><a class="text-link" href="#quick-features">{{ qf.features | escape }} →</a></nav>

@@ -13,6 +13,8 @@ translation_key: audience-requests
 
 ## 初回：利用を申請する
 
+{% include request-verification-note.html %}
+
 {% include audience-request-steps.html group='application' %}
 
 アプリが端末の認証情報を生成し、この PC に保存します。ログイン用パスワードの作成・メモ・入力は不要です。次回以降は保存済みの情報で自動接続します。

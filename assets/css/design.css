@@ -1616,3 +1616,5 @@ html[data-theme="dark"] .hero-visual figcaption.hero-film-caption {
 @media (max-width:580px) {
   .site-header .nav-links { column-gap:16px }
 }
+
+@media (max-width:480px) { .site-header .nav-links .nav-community { display:none; } }

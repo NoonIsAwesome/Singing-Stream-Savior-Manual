@@ -1,0 +1,21 @@
+{% assign qf_lang = page.lang | default: site.lang | default: 'zh-TW' %}
+{% assign qf = site.data.quick_features[qf_lang] %}
+<section class="quick-features" id="quick-features" aria-labelledby="quick-features-title">
+  <h2 id="quick-features-title">{{ qf.title | escape }}</h2>
+  <p>{{ qf.intro | escape }}</p>
+  <div class="quick-features-grid">
+    {% for entry in qf.entries %}
+      {% assign chapter = site.data.chapters | where: 'key', entry.key | first %}
+      {% capture detail %}{% include chapter-url.html chapter=chapter lang=qf_lang %}{% endcapture %}
+      {% assign label = site.data.i18n[qf_lang].nav[entry.label] | default: entry.key %}
+      <section class="quick-feature-panel">
+        <h3>{{ label | escape }}</h3>
+        <ol>{% for step in entry.steps %}<li>{{ step | escape }}</li>{% endfor %}</ol>
+        <p><strong>{{ qf.done | escape }}：</strong>{{ entry.done | escape }}</p>
+        {% if entry.image %}{% assign shot = '/assets/images/' | append: entry.image | relative_url %}<figure><a href="{{ shot }}"><img src="{{ shot }}" loading="lazy" alt="{{ label | escape }}"></a><figcaption>{{ qf.image_note | escape }} · {{ qf.expand | escape }}</figcaption></figure>{% endif %}
+        {% if entry.key == 'audience-requests' %}<p>{{ qf.verification | escape }}</p>{% endif %}
+        <a href="{{ detail | strip | relative_url }}">{{ qf.details | escape }} →</a>
+      </section>
+    {% endfor %}
+  </div>
+</section>

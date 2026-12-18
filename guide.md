@@ -8,6 +8,8 @@ manual_bundle: true
 
 # 全部教學章節與基礎操作
 
+{% include quick-feature-links.html %}
+
 先從下方選擇要完成的事。安裝、播放、歌詞與其他基礎操作可在本頁連續閱讀；**進階直播音訊與 Profile（人聲效果器）**提供獨立教學。手機閱讀或只需要一個功能時，建議開啟對應的章節頁。
 
 <nav class="article-outline manual-chapter-index" aria-label="全部教學章節">
@@ -30,3 +32,5 @@ manual_bundle: true
 </section>
 {% endif %}
 {% endfor %}
+
+{% include quick-feature-list.html %}

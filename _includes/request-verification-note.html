@@ -1,0 +1,2 @@
+{% assign qf_lang = page.lang | default: site.lang | default: 'zh-TW' %}
+<p class="quick-feature-notice">{{ site.data.quick_features[qf_lang].verification | escape }}</p>

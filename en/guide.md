@@ -8,6 +8,8 @@ manual_bundle: true
 
 # Singing Stream Savior 2.2 User Manual
 
+{% include quick-feature-links.html %}
+
 [Video and volume balance guide]({{ '/en/video-and-volume.html' | relative_url }})
 
 
@@ -388,3 +390,5 @@ The Recent Projects list automatically removes entries whose `.bgmsproj` file ha
 {% include youtube-troubleshooting.html %}
 
 {% include desktop-2180-guide.html section="appearance" %}
+
+{% include quick-feature-list.html %}
