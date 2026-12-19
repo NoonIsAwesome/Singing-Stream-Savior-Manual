@@ -1,8 +1,8 @@
 # Local release preparation. Official publication closeout replaces the timestamp.
 release:
   version: "2.2.2.4"
-  date: "2026-12-18"
-  publishedAt: "2026-12-18T00:00:00Z"
+  date: "2026-12-19"
+  publishedAt: "2026-12-19T04:36:25Z"
   latest: true
   release_url: "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/tag/v2.2.2.4"
   type:
