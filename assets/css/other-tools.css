@@ -71,7 +71,7 @@ html[data-theme="dark"] .tools-page .tool-actions .button:hover { background:var
 .tool-category > h2 { color:var(--teal); font-size:17px; margin:0 0 10px; line-height:1.4 }
 .tool-audio-icon { display:grid; place-items:center; flex:0 0 64px; height:64px; border:1px solid var(--line); border-radius:15px; background:var(--paper); color:var(--teal) }
 .tool-audio-icon svg { width:36px; height:36px; fill:none; stroke:currentColor; stroke-width:1.55; stroke-linecap:round; stroke-linejoin:round }
-.tool-preview { color:var(--teal); font-weight:700 }
+.tool-portable { color:var(--teal); font-weight:700 }
 @media (max-width:640px) {
   .tool-audio-icon { flex-basis:46px; height:46px; border-radius:11px }
   .tool-audio-icon svg { width:27px; height:27px }

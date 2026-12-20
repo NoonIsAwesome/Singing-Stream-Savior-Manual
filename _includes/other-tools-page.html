@@ -29,7 +29,7 @@
         {% else %}<img src="{{ '/assets/images/singing-stream-savior-brand.png' | relative_url }}" width="64" height="64" alt="" loading="lazy">{% endif %}
         <div>
           <h3 id="{{ tool.id | escape }}-title">{{ tool.name | escape }}</h3>
-          <p class="tool-meta">{% if tool.preview %}<span class="tool-preview">{{ tools_ui.preview | escape }} {{ tool.version | escape }}</span>{% else %}<span>v{{ tool.version | escape }}</span>{% endif %}<span>{{ tools_ui.platform | escape }}</span></p>
+          <p class="tool-meta">{% if tool.portable %}<span class="tool-portable">{{ tools_ui.portable | escape }}</span>{% else %}<span>v{{ tool.version | escape }}</span>{% endif %}<span>{{ tools_ui.platform | escape }}</span></p>
         </div>
       </div>
       <p class="tool-summary">{{ tool_text.summary | escape }}</p>

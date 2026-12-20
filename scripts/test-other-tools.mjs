@@ -22,13 +22,13 @@ test('tool releases have one complete metadata authority and five complete trans
     assert.ok(!source.includes('XFanArtDownloader.exe'), 'locale wrappers do not duplicate release metadata');
   }
   for (const tool of toolData.tools) {
-    assert.match(tool.version, tool.preview ? /^\d+$/ : /^\d+(?:\.\d+){3}$/);
+    assert.match(tool.version, tool.portable ? /^\d+$/ : /^\d+(?:\.\d+){3}$/);
     assert.ok(toolData.categories.includes(tool.category));
     assert.match(tool.sha256, /^[a-f0-9]{64}$/);
     assert.ok(Number.isSafeInteger(tool.bytes) && tool.bytes > 0);
     if (tool.repository) assert.match(tool.repository, /^https:\/\/github\.com\/NoonIsAwesome\/[A-Za-z0-9_-]+$/);
     assert.ok(!tool.filename.includes('/') && !tool.filename.includes('\\'));
-    if (tool.download_path) assert.ok(tool.preview && tool.download_path.endsWith('/' + tool.filename));
+    if (tool.download_path) assert.ok(tool.portable && tool.download_path.endsWith('/' + tool.filename));
     if (tool.download_url) assert.equal(new URL(tool.download_url).protocol, 'https:');
     if (tool.id === 'fanart-downloader') {
       // 同版號重建使用內容識別路徑，避免 immutable 快取送出舊檔。
@@ -133,5 +133,8 @@ test('Noon Router ZIP is an independent same-site download, including under a ba
   const entry = toolData.tools.find(tool => tool.id === 'noon-router');
   assert.equal(toolDownloadUrl(entry, '/guide/'), '/guide' + entry.download_path);
   assert.equal(entry.repository, undefined);
+  assert.equal(entry.portable, true);
+  assert.ok(entry.filename === 'NoonRouter-Windows-x64.zip');
+  for (const locale of toolLocales) assert.match(entry.text[locale].steps[0], /NoonRouter\.exe/);
   assert.notEqual(entry.category, toolData.tools.find(tool => tool.id === 'fanart-downloader').category);
 });

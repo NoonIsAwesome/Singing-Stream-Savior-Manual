@@ -22,8 +22,8 @@
         "audio": "音訊工具",
         "fanart": "創作與收藏"
       },
-      "preview": "試用版",
-      "zip_download_source": "官網下載 · ZIP"
+      "zip_download_source": "官網下載 · ZIP",
+      "portable": "免安裝"
     },
     "zh-CN": {
       "title": "其他工具",
@@ -47,8 +47,8 @@
         "audio": "音频工具",
         "fanart": "创作与收藏"
       },
-      "preview": "试用版",
-      "zip_download_source": "官网下载 · ZIP"
+      "zip_download_source": "官网下载 · ZIP",
+      "portable": "免安装"
     },
     "en": {
       "title": "Other tools",
@@ -72,8 +72,8 @@
         "audio": "Audio tools",
         "fanart": "Creative and collection tools"
       },
-      "preview": "Preview",
-      "zip_download_source": "Official download · ZIP"
+      "zip_download_source": "Official download · ZIP",
+      "portable": "Portable"
     },
     "ja": {
       "title": "その他のツール",
@@ -97,8 +97,8 @@
         "audio": "オーディオツール",
         "fanart": "制作・コレクション"
       },
-      "preview": "プレビュー版",
-      "zip_download_source": "公式ダウンロード · ZIP"
+      "zip_download_source": "公式ダウンロード · ZIP",
+      "portable": "ポータブル版"
     },
     "ko": {
       "title": "다른 도구",
@@ -122,8 +122,8 @@
         "audio": "오디오 도구",
         "fanart": "창작 및 수집"
       },
-      "preview": "미리보기",
-      "zip_download_source": "공식 다운로드 · ZIP"
+      "zip_download_source": "공식 다운로드 · ZIP",
+      "portable": "무설치"
     }
   },
   "tools": [
@@ -222,11 +222,10 @@
       "name": "Noon Router",
       "category": "audio",
       "version": "1700",
-      "preview": true,
-      "filename": "NoonRouter-Windows-x64-Preview-1700.zip",
-      "download_path": "/assets/downloads/noon-router/preview-1700/NoonRouter-Windows-x64-Preview-1700.zip",
-      "bytes": 879737,
-      "sha256": "ee88f20fd98fab8b0b7dd9a46f69be703ad128e464869bd998a382aeca6a8894",
+      "filename": "NoonRouter-Windows-x64.zip",
+      "download_path": "/assets/downloads/noon-router/build-1700/NoonRouter-Windows-x64.zip",
+      "bytes": 1168795,
+      "sha256": "e59f983a005c36c4601676725f0d1d13566f8ebc8b078c54a2685287a74815e3",
       "text": {
         "zh-TW": {
           "summary": "擷取 Windows 指定程式或播放裝置的聲音，分別調整音量，再混音送到指定輸出。",
@@ -235,11 +234,11 @@
             "各路可獨立調整音量及靜音；可輸出至已安裝的虛擬音訊裝置。"
           ],
           "steps": [
-            "下載並完整解壓縮，先退出其他 Noon Router，再執行 Start-Trial.cmd。",
+            "下載並完整解壓縮，先退出其他 Noon Router，再雙擊資料夾最外層的 NoonRouter.exe。",
             "新增來源，接到 Mix，再選擇不同的輸出裝置；先用低音量試聽。"
           ],
-          "privacy": "試用設定存放在解壓後的 TrialData。預設不擷取任何音訊。",
-          "limits": "只供 WASAPI 試用，不附 ASIO／VST3 輔助程式或虛擬音訊驅動。逐程式擷取建議使用 Windows 11，分開的程式音源不保證精準同步。",
+          "privacy": "接線與裝置設定存在解壓後的 Data 資料夾，不會覆蓋其他版本的設定。預設不擷取音訊。",
+          "limits": "本下載支援 WASAPI，不附 ASIO／VST3 輔助程式或虛擬音訊驅動。逐程式擷取建議使用 Windows 11，分開的程式音源不保證精準同步。",
           "privacy_label": "本機資料",
           "limits_label": "使用限制"
         },
@@ -250,11 +249,11 @@
             "各路可独立调节音量及静音；可输出到已安装的虚拟音频设备。"
           ],
           "steps": [
-            "下载并完整解压，退出其他 Noon Router 后运行 Start-Trial.cmd。",
+            "下载并完整解压，退出其他 Noon Router 后双击文件夹最外层的 NoonRouter.exe。",
             "添加来源并连到 Mix，选择不同的输出设备，再以低音量试听。"
           ],
-          "privacy": "试用设置保存在解压后的 TrialData 中。默认不捕获音频。",
-          "limits": "仅供 WASAPI 试用，不含 ASIO／VST3 辅助程序或虚拟音频驱动。逐程序捕获建议使用 Windows 11，不保证独立程序的音频精确同步。",
+          "privacy": "路由和设备设置保存在解压后的 Data 文件夹中，不会覆盖其他版本的设置。默认不捕获音频。",
+          "limits": "此下载支持 WASAPI，不含 ASIO／VST3 辅助程序或虚拟音频驱动。逐程序捕获建议使用 Windows 11，不保证独立程序的音频精确同步。",
           "privacy_label": "本地数据",
           "limits_label": "使用限制"
         },
@@ -265,11 +264,11 @@
             "Adjust gain and mute per route, and send audio to a virtual device you already have installed."
           ],
           "steps": [
-            "Extract the whole ZIP, quit any other Noon Router instance, and run Start-Trial.cmd.",
+            "Extract the entire ZIP, quit other Noon Router instances, and double-click NoonRouter.exe in the top-level folder.",
             "Add a source, connect it through a Mix to a different output, and start at low volume."
           ],
-          "privacy": "Preview settings stay in TrialData in the extracted folder. No audio is captured by default.",
-          "limits": "WASAPI preview only. ASIO/VST3 helpers and virtual audio drivers are not included. Windows 11 is recommended for per-app capture. Separate app sources are not guaranteed to be sample-accurate.",
+          "privacy": "Routing and device settings stay in the extracted Data folder, separate from other copies. No audio is captured by default.",
+          "limits": "This package supports WASAPI. ASIO/VST3 helpers and virtual audio drivers are not included. Windows 11 is recommended for per-app capture. Separate app sources are not guaranteed to be sample-accurate.",
           "privacy_label": "Local data",
           "limits_label": "Limitations"
         },
@@ -280,11 +279,11 @@
             "経路ごとに音量とミュートを調整し、インストール済みの仮想オーディオデバイスにも出力。"
           ],
           "steps": [
-            "ZIP をすべて展開し、ほかの Noon Router を終了してから Start-Trial.cmd を実行します。",
+            "ZIP をすべて展開し、ほかの Noon Router を終了してから、最上位フォルダーの NoonRouter.exe をダブルクリックします。",
             "入力を Mix 経由で別の出力先に接続し、小さな音量から試してください。"
           ],
-          "privacy": "設定は展開先の TrialData に保存されます。初期状態では音声を取り込みません。",
-          "limits": "WASAPI のプレビュー版です。ASIO／VST3 補助ツールや仮想オーディオドライバーは同梱していません。アプリ単位の取り込みには Windows 11 を推奨します。別々のアプリの厳密な同期は保証しません。",
+          "privacy": "接続やデバイスの設定は展開先の Data に保存され、ほかのコピーの設定には影響しません。初期状態では音声を取り込みません。",
+          "limits": "このパッケージは WASAPI に対応します。ASIO／VST3 補助ツールや仮想オーディオドライバーは同梱していません。アプリ単位の取り込みには Windows 11 を推奨します。別々のアプリの厳密な同期は保証しません。",
           "privacy_label": "ローカルデータ",
           "limits_label": "利用上の制限"
         },
@@ -295,15 +294,16 @@
             "경로별 볼륨과 음소거를 조절하고, 이미 설치된 가상 오디오 장치로 출력할 수 있습니다."
           ],
           "steps": [
-            "ZIP 전체를 압축 해제하고 다른 Noon Router를 종료한 다음 Start-Trial.cmd를 실행하세요.",
+            "ZIP 전체를 압축 해제하고 다른 Noon Router를 종료한 다음, 최상위 폴더의 NoonRouter.exe를 두 번 클릭하세요.",
             "소스를 Mix를 거쳐 다른 출력 장치에 연결하고 낮은 볼륨에서 시작하세요."
           ],
-          "privacy": "미리보기 설정은 압축 해제 폴더의 TrialData에 저장됩니다. 기본 상태에서는 오디오를 캡처하지 않습니다.",
-          "limits": "WASAPI 미리보기입니다. ASIO/VST3 도우미와 가상 오디오 드라이버는 포함되지 않습니다. 앱별 캡처에는 Windows 11을 권장하며, 별도 앱 소스 간 정밀 동기화는 보장하지 않습니다.",
+          "privacy": "연결 및 장치 설정은 압축 해제 폴더의 Data에 따로 저장됩니다. 기본 상태에서는 오디오를 캡처하지 않습니다.",
+          "limits": "이 패키지는 WASAPI를 지원합니다. ASIO/VST3 도우미와 가상 오디오 드라이버는 포함되지 않습니다. 앱별 캡처에는 Windows 11을 권장하며, 별도 앱 소스 간 정밀 동기화는 보장하지 않습니다.",
           "privacy_label": "로컬 데이터",
           "limits_label": "제한 사항"
         }
-      }
+      },
+      "portable": true
     }
   ],
   "categories": [
