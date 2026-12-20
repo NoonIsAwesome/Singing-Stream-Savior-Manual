@@ -1,0 +1,35 @@
+# Local release preparation. Official publication closeout replaces the timestamp.
+release:
+  version: "2.2.2.5"
+  date: "2026-12-20"
+  publishedAt: "2026-12-20T00:00:00Z"
+  latest: true
+  release_url: "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/tag/v2.2.2.5"
+  type:
+    en: "Fixed switching from OBS to VB-CABLE during playback with ASIO monitoring."
+    zh-TW: "修正使用 ASIO 監聽時，播放中從 OBS 切換至 VB-CABLE 可能無聲的問題。"
+    zh-CN: "修复使用 ASIO 监听时，播放中从 OBS 切换至 VB-CABLE 可能无声的问题。"
+    ja: "ASIO モニター使用中に再生しながら OBS から VB-CABLE に切り替えると無音になることがある問題を修正しました。"
+    ko: "ASIO 모니터링 중 재생하면서 OBS에서 VB-CABLE로 전환할 때 소리가 나지 않을 수 있던 문제를 수정했습니다."
+  summary:
+    en: "Fixed switching from OBS to VB-CABLE during playback with ASIO monitoring."
+    zh-TW: "修正使用 ASIO 監聽時，播放中從 OBS 切換至 VB-CABLE 可能無聲的問題。"
+    zh-CN: "修复使用 ASIO 监听时，播放中从 OBS 切换至 VB-CABLE 可能无声的问题。"
+    ja: "ASIO モニター使用中に再生しながら OBS から VB-CABLE に切り替えると無音になることがある問題を修正しました。"
+    ko: "ASIO 모니터링 중 재생하면서 OBS에서 VB-CABLE로 전환할 때 소리가 나지 않을 수 있던 문제를 수정했습니다."
+  items:
+    en:
+      - "An inactive Windows monitor selection could block the switch. If the change is rejected, Stream Output now shows the previous destination."
+      - "Join the Singing Stream Savior Discord community to ask questions, report issues, request features, discuss the app, or get update announcements. [Join the Discord community](https://discord.gg/3ST7NyCSrT)"
+    zh-TW:
+      - "先前選過的 Windows 監聽裝置不再阻擋切換。若切換失敗，直播輸出選單會回復原本的目的地。"
+      - "歡迎加入歌回救星 Discord 群組，詢問使用問題、回報異常、許願新功能、參與討論或接收更新通知。[加入 Discord 群組](https://discord.gg/3ST7NyCSrT)"
+    zh-CN:
+      - "之前选择的 Windows 监听设备不再阻止切换。若切换失败，直播输出列表会恢复原来的目标。"
+      - "欢迎加入歌回救星 Discord 群组，咨询使用问题、反馈异常、提出功能建议、参与讨论或接收更新通知。[加入 Discord 群组](https://discord.gg/3ST7NyCSrT)"
+    ja:
+      - "以前選択した Windows モニター機器が切り替えを妨げないようにしました。切り替えに失敗した場合、配信出力の表示は元の出力先に戻ります。"
+      - "歌回救星の Discord コミュニティでは、使い方の質問、不具合報告、機能のリクエスト、情報交換ができます。アップデートのお知らせもご覧いただけます。[Discord に参加する](https://discord.gg/3ST7NyCSrT)"
+    ko:
+      - "이전에 선택한 Windows 모니터 장치가 전환을 막지 않도록 했습니다. 전환에 실패하면 방송 출력 목록에 기존 대상이 다시 표시됩니다."
+      - "Singing Stream Savior Discord 커뮤니티에 참여해 사용법을 질문하거나 문제를 신고하고, 기능을 제안하거나 다른 사용자와 의견을 나눌 수 있습니다. 업데이트 소식도 받아 보세요. [Discord 커뮤니티 참여하기](https://discord.gg/3ST7NyCSrT)"
