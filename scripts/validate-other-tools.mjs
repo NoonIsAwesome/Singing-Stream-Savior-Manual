@@ -1,4 +1,5 @@
 import { readFileSync, existsSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { configuredBasePath } from './site-base-path.mjs';
@@ -9,7 +10,7 @@ const route = locale => `${locale === 'zh-TW' ? '' : locale + '/'}other-tools.ht
 const attribute = (tag, name) => tag.match(new RegExp(`\\s${name}=["']([^"']*)["']`, 'i'))?.[1] || '';
 const plainText = html => html.replace(/<[^>]*>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").trim();
 export const toolReleaseUrl = tool => `${tool.repository}/releases/download/v${tool.version}/${tool.filename}`;
-export const toolDownloadUrl = tool => tool.download_url || toolReleaseUrl(tool);
+export const toolDownloadUrl = (tool, base = '/') => tool.download_path ? base + tool.download_path.slice(1) : tool.download_url || toolReleaseUrl(tool);
 const hasClass = (tag, name) => attribute(tag, 'class').split(/\s+/).includes(name);
 
 // 驗證實際產出的頁面，防止誤接手冊或歌回救星下載點。 / Validate rendered routes and keep tool downloads separate from the S3S guide.
@@ -41,13 +42,13 @@ export function validateOtherTools(root, base = '/', data = toolData) {
         errors.push(`${page}: missing alternate ${lang}`);
     }
     for (const tool of data.tools) {
-      const expected = toolDownloadUrl(tool);
+      const expected = toolDownloadUrl(tool, base);
       const downloads = links.filter(tag => attribute(tag, 'data-tool-download') === tool.id);
       // 主按鈕與備援必須各守其位，且不能借用歌回救星的統計標記。
       // Keep primary and backup roles distinct; never reuse S3S download-counter markers.
       if (!downloads.some(tag => attribute(tag, 'href') === expected && hasClass(tag, 'button')))
         errors.push(`${page}: missing primary download for ${tool.id}`);
-      if (!links.some(tag => attribute(tag, 'href') === tool.repository))
+      if (tool.repository && !links.some(tag => attribute(tag, 'href') === tool.repository))
         errors.push(`${page}: missing source code link for ${tool.id}`);
       if (!html.includes(tool.sha256) || !html.includes(String(tool.bytes)))
         errors.push(`${page}: incomplete download integrity details for ${tool.id}`);
@@ -59,6 +60,16 @@ export function validateOtherTools(root, base = '/', data = toolData) {
       if (!html.includes(text.summary) || !html.includes(text.privacy) || !html.includes(text.limits))
         errors.push(`${page}: incomplete localized tool information for ${tool.id}`);
     }
+  }
+  for (const tool of data.tools.filter(tool => tool.download_path)) {
+    if (!/^\/assets\/downloads\/[a-z0-9-]+\/[a-z0-9-]+\/[A-Za-z0-9.-]+\.zip$/.test(tool.download_path)) {
+      errors.push('Invalid local download path for ' + tool.id); continue;
+    }
+    const archive = join(root, tool.download_path.slice(1));
+    if (!existsSync(archive)) { errors.push('Missing published ZIP for ' + tool.id); continue; }
+    const bytes = readFileSync(archive);
+    if (bytes.length !== tool.bytes || createHash('sha256').update(bytes).digest('hex') !== tool.sha256)
+      errors.push('Published ZIP does not match metadata for ' + tool.id);
   }
   return errors;
 }

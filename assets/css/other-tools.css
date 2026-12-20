@@ -8,7 +8,7 @@
 .tool-intro { max-width:76ch }
 .tool-title { display:flex; align-items:center; gap:16px }
 .tool-title img { width:64px; height:64px; object-fit:contain; flex-shrink:0 }
-.tool-title h2 { color:var(--ink); font-size:clamp(25px,3vw,34px); line-height:1.3; letter-spacing:-.025em; overflow-wrap:anywhere }
+.tool-title h3 { color:var(--ink); font-size:clamp(25px,3vw,34px); line-height:1.3; letter-spacing:-.025em; overflow-wrap:anywhere }
 .tool-meta { display:flex; flex-wrap:wrap; gap:4px 18px; margin-top:6px; font-size:13px; font-variant-numeric:tabular-nums }
 .tool-summary { margin-top:24px; color:var(--ink-800); font-size:18px; line-height:1.8 }
 .tool-actions { display:flex; flex-wrap:wrap; align-items:center; gap:12px 24px; margin-top:24px }
@@ -22,14 +22,14 @@
 .tool-visual img { display:block; width:100%; height:auto }
 .tool-visual figcaption { margin-top:10px; color:var(--muted); font-size:12px; line-height:1.7 }
 .tool-body { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:64px; margin-top:48px }
-.tools-main h3 { color:var(--ink); font-size:19px; line-height:1.5; margin-bottom:12px }
+.tools-main h4 { color:var(--ink); font-size:19px; line-height:1.5; margin-bottom:12px }
 .tool-body ul,.tool-body ol { margin:0; padding-left:1.5em; color:var(--ink-800) }
 .tool-body li { padding-left:4px; margin-bottom:12px; line-height:1.85 }
 .tool-body li:last-child { margin-bottom:0 }
 .tool-body li::marker { color:var(--teal); font-variant-numeric:tabular-nums }
 .tool-notes { margin-top:40px; padding-top:32px; border-top:1px solid var(--line); display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:64px }
 .tool-notes p { max-width:70ch; font-size:14px; line-height:1.9; color:var(--ink-700) }
-.tool-notes h3 { font-size:16px; margin-bottom:8px }
+.tool-notes h4 { font-size:16px; margin-bottom:8px }
 .tool-file-details { margin-top:32px; font-size:13px }
 .tool-file-details summary { display:list-item; width:fit-content; cursor:pointer; min-height:44px; padding-block:10px; color:var(--teal); font-weight:700 }
 .tool-file-details summary:focus-visible { outline:3px solid var(--teal); outline-offset:4px; border-radius:2px }
@@ -52,7 +52,7 @@ html[data-theme="dark"] .tools-page .tool-actions .button:hover { background:var
   .tools-main { width:calc(100% - 40px) }
   .tool-title { gap:12px }
   .tool-title img { width:46px; height:46px }
-  .tool-title h2 { font-size:24px }
+  .tool-title h3 { font-size:24px }
   .tool-summary { font-size:17px }
   .tool-actions { align-items:flex-start; flex-direction:column; gap:8px }
   .tool-body,.tool-notes { grid-template-columns:minmax(0,1fr); gap:28px; margin-top:32px }
@@ -60,4 +60,20 @@ html[data-theme="dark"] .tools-page .tool-actions .button:hover { background:var
   .tool-notes { padding-top:28px }
   .tool-file-details dl { padding:16px }
   .tool-file-details dl > div { grid-template-columns:minmax(0,1fr); gap:4px }
+}
+
+.tools-heading { margin-bottom:24px }
+.tools-categories { display:flex; flex-wrap:wrap; gap:8px 12px; margin-bottom:38px }
+.tools-categories a { display:inline-flex; align-items:center; min-height:44px; padding:4px 16px; border:1px solid var(--line); border-radius:24px; color:var(--teal); font-weight:700 }
+.tools-categories a:focus-visible { outline:3px solid var(--teal); outline-offset:3px }
+.tool-category { margin-top:0; scroll-margin-top:100px }
+.tool-category + .tool-category { margin-top:58px }
+.tool-category > h2 { color:var(--teal); font-size:17px; margin:0 0 10px; line-height:1.4 }
+.tool-audio-icon { display:grid; place-items:center; flex:0 0 64px; height:64px; border:1px solid var(--line); border-radius:15px; background:var(--paper); color:var(--teal) }
+.tool-audio-icon svg { width:36px; height:36px; fill:none; stroke:currentColor; stroke-width:1.55; stroke-linecap:round; stroke-linejoin:round }
+.tool-preview { color:var(--teal); font-weight:700 }
+@media (max-width:640px) {
+  .tool-audio-icon { flex-basis:46px; height:46px; border-radius:11px }
+  .tool-audio-icon svg { width:27px; height:27px }
+  .tool-category { scroll-margin-top:24px }
 }

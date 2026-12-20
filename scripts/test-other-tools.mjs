@@ -1,7 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { mkdtempSync, mkdirSync, readFileSync, writeFileSync, rmSync } from 'node:fs';
-import { join } from 'node:path';
+import { copyFileSync } from 'node:fs';
+import { dirname, join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { runInNewContext } from 'node:vm';
 import { toolData, toolLocales, toolDownloadUrl, toolReleaseUrl, validateOtherTools } from './validate-other-tools.mjs';
@@ -21,11 +22,13 @@ test('tool releases have one complete metadata authority and five complete trans
     assert.ok(!source.includes('XFanArtDownloader.exe'), 'locale wrappers do not duplicate release metadata');
   }
   for (const tool of toolData.tools) {
-    assert.match(tool.version, /^\d+(?:\.\d+){3}$/);
+    assert.match(tool.version, tool.preview ? /^\d+$/ : /^\d+(?:\.\d+){3}$/);
+    assert.ok(toolData.categories.includes(tool.category));
     assert.match(tool.sha256, /^[a-f0-9]{64}$/);
     assert.ok(Number.isSafeInteger(tool.bytes) && tool.bytes > 0);
-    assert.match(tool.repository, /^https:\/\/github\.com\/NoonIsAwesome\/[A-Za-z0-9_-]+$/);
+    if (tool.repository) assert.match(tool.repository, /^https:\/\/github\.com\/NoonIsAwesome\/[A-Za-z0-9_-]+$/);
     assert.ok(!tool.filename.includes('/') && !tool.filename.includes('\\'));
+    if (tool.download_path) assert.ok(tool.preview && tool.download_path.endsWith('/' + tool.filename));
     if (tool.download_url) assert.equal(new URL(tool.download_url).protocol, 'https:');
     if (tool.id === 'fanart-downloader') {
       // 同版號重建使用內容識別路徑，避免 immutable 快取送出舊檔。
@@ -45,6 +48,11 @@ test('tool releases have one complete metadata authority and five complete trans
 function withFixture(change, check, data = toolData) {
   const root = mkdtempSync(join(tmpdir(), 'noon-other-tools-'));
   try {
+    for (const tool of data.tools.filter(tool => tool.download_path)) {
+      const archive = join(root, tool.download_path.slice(1));
+      mkdirSync(dirname(archive), { recursive:true });
+      copyFileSync(new URL('..' + tool.download_path, import.meta.url), archive);
+    }
     for (const locale of toolLocales) {
       const prefix = locale === 'zh-TW' ? '' : locale + '/';
       mkdirSync(join(root, prefix), { recursive: true });
@@ -54,7 +62,7 @@ function withFixture(change, check, data = toolData) {
       }).join('');
       const tools = data.tools.map(tool => {
         const mirror = tool.mirror_url ? `<a class="tool-source" href="${tool.mirror_url}" data-tool-download="${tool.id}">${data.ui[locale].mirror}</a>` : '';
-        return `<a class="button" href="${toolDownloadUrl(tool)}" data-tool-download="${tool.id}">Download</a><a href="${tool.repository}">Source</a>${mirror}${tool.sha256} ${tool.bytes} ${tool.text[locale].summary} ${tool.text[locale].privacy} ${tool.text[locale].limits}`;
+        return `<a class="button" href="${toolDownloadUrl(tool)}" data-tool-download="${tool.id}">Download</a> ${tool.repository ? `<a href="${tool.repository}">Source</a>` : ''}${mirror}${tool.sha256} ${tool.bytes} ${tool.text[locale].summary} ${tool.text[locale].privacy} ${tool.text[locale].limits}`;
       }).join('');
       let html = `<html lang="${locale}"><h1>${data.ui[locale].title}</h1><a aria-current="page" href="/${prefix}other-tools.html">Tools</a>${languages}${tools}</html>`;
       html = change(html, locale);
@@ -67,7 +75,7 @@ test('rendered tools validator accepts all localized routes and configured mirro
 
 test('future tools without a custom URL retain the GitHub release primary fallback', () => {
   const data = structuredClone(toolData);
-  for (const tool of data.tools) { delete tool.download_url; delete tool.mirror_url; }
+  for (const tool of data.tools.filter(tool => tool.repository)) { delete tool.download_url; delete tool.mirror_url; }
   withFixture(html => html, errors => assert.deepEqual(errors, []), data);
   const include = readFileSync(new URL('../_includes/other-tools-page.html', import.meta.url), 'utf8');
   assert.match(include, /tool\.download_url\s*\|\s*default:\s*tool_release_download/);
@@ -119,4 +127,11 @@ test('FanArt downloads never increment the Singing Stream Savior download counte
   }
   await new Promise(resolve => setImmediate(resolve));
   assert.deepEqual(calls, []);
+});
+
+test('Noon Router ZIP is an independent same-site download, including under a base path', () => {
+  const entry = toolData.tools.find(tool => tool.id === 'noon-router');
+  assert.equal(toolDownloadUrl(entry, '/guide/'), '/guide' + entry.download_path);
+  assert.equal(entry.repository, undefined);
+  assert.notEqual(entry.category, toolData.tools.find(tool => tool.id === 'fanart-downloader').category);
 });
