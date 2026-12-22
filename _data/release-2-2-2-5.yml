@@ -3,7 +3,7 @@ release:
   version: "2.2.2.5"
   date: "2026-12-21"
   publishedAt: "2026-12-21T02:56:29Z"
-  latest: true
+  latest: false
   release_url: "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/tag/v2.2.2.5"
   type:
     en: "Fixed switching from OBS to VB-CABLE during playback with ASIO monitoring."
