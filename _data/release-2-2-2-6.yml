@@ -1,6 +1,7 @@
 release:
   version: "2.2.2.6"
   date: "2026-12-23"
+  publishedAt: "2026-12-23T20:23:59Z"
   latest: true
   release_url: "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/tag/v2.2.2.6"
   type:
